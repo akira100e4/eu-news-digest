@@ -1,0 +1,73 @@
+{
+  "rss_feeds": [
+    {
+      "name": "Euractiv",
+      "url": "https://www.euractiv.com/feed/",
+      "priority": "high"
+    },
+    {
+      "name": "Politico Europe",
+      "url": "https://www.politico.eu/feed/",
+      "priority": "high"
+    },
+    {
+      "name": "EU Observer",
+      "url": "https://euobserver.com/rss",
+      "priority": "high"
+    },
+    {
+      "name": "European Council",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/rss/",
+      "priority": "medium"
+    },
+    {
+      "name": "European Parliament News",
+      "url": "https://www.europarl.europa.eu/news/en/rss/allnews",
+      "priority": "medium"
+    },
+    {
+      "name": "The Parliament Magazine",
+      "url": "https://www.theparliamentmagazine.eu/rss.xml",
+      "priority": "medium"
+    }
+  ],
+  "newsapi_config": {
+    "enabled": true,
+    "sources": "bbc-news,reuters,the-guardian,le-monde,der-spiegel",
+    "keywords": [
+      "European Union",
+      "EU integration",
+      "European federalism",
+      "EU foreign policy",
+      "European Commission",
+      "European Parliament",
+      "EU enlargement",
+      "EU defense"
+    ]
+  },
+  "filtering_keywords": {
+    "required": [
+      "European Union",
+      "EU",
+      "Europe",
+      "Brussels",
+      "European Commission",
+      "European Parliament",
+      "European Council"
+    ],
+    "priority": [
+      "integration",
+      "federalism",
+      "federal",
+      "common foreign policy",
+      "defense union",
+      "enlargement",
+      "treaty",
+      "sovereignty"
+    ],
+    "exclude": [
+      "Brexit outcome",
+      "anti-EU sentiment only"
+    ]
+  }
+}
